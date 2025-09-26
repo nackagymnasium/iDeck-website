@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iDeck - StreamDeck Alternative for iPhone</title>
+    <meta name="description" content="iDeck - Transform your iPhone into a powerful StreamDeck alternative. Control your computer remotely with customizable buttons and commands.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>iDeck</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+                <li><a href="#setup" class="nav-link">Setup</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform Your iPhone into a <span class="gradient-text">StreamDeck</span></h1>
+                <p class="hero-subtitle">Control your computer remotely with iDeck - the powerful StreamDeck alternative that runs in your iPhone's browser. Create custom buttons, execute commands, and boost your productivity.</p>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn btn-primary">Get Started</a>
+                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose iDeck?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="currentColor" stroke-width="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="17" x2="12" y2="21" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Web-Based Control</h3>
+                    <p>No app installation required. Access iDeck directly from your iPhone's Safari browser with full functionality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="currentColor" stroke-width="2"/>
+                            <rect x="7" y="7" width="3" height="3" rx="1" fill="currentColor"/>
+                            <rect x="14" y="7" width="3" height="3" rx="1" fill="currentColor"/>
+                            <rect x="7" y="14" width="3" height="3" rx="1" fill="currentColor"/>
+                            <rect x="14" y="14" width="3" height="3" rx="1" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Customizable Grid</h3>
+                    <p>Create your perfect layout with configurable button grids. Adjust rows, columns, and button functions to match your workflow.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Powerful Commands</h3>
+                    <p>Execute shell commands, keyboard shortcuts, and system controls directly from your phone with a single tap.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M19.4 15A1.65 1.65 0 0 0 21 13.09A1.65 1.65 0 0 0 19.4 9M14.5 4.1A1.65 1.65 0 0 0 11.91 3A1.65 1.65 0 0 0 9.5 4.1M9.5 19.9A1.65 1.65 0 0 0 11.91 21A1.65 1.65 0 0 0 14.5 19.9M4.6 15A1.65 1.65 0 0 0 3 13.09A1.65 1.65 0 0 0 4.6 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Local Network</h3>
+                    <p>Secure connection over your local network. No internet required - your data stays private and commands execute instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <h2 class="section-title">See iDeck in Action</h2>
+            <div class="screenshots-grid">
+                <div class="screenshot-card">
+                    <div class="phone-mockup">
+                        <div class="app-preview">
+                            <img src="button-grid.svg" alt="iDeck Button Grid Interface" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <h3>Button Grid Interface</h3>
+                    <p>Customizable grid of buttons for all your commands and shortcuts.</p>
+                </div>
+                
+                <div class="screenshot-card">
+                    <div class="phone-mockup">
+                        <div class="app-preview">
+                            <img src="settings-screen.svg" alt="iDeck Settings Screen" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <h3>Settings & Configuration</h3>
+                    <p>Easy setup and configuration options to personalize your experience.</p>
+                </div>
+                
+                <div class="screenshot-card">
+                    <div class="phone-mockup">
+                        <div class="app-preview">
+                            <img src="home-screen.svg" alt="iDeck on iPhone Home Screen" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <h3>Home Screen App</h3>
+                    <p>Add iDeck to your home screen for quick access anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download">
+        <div class="container">
+            <div class="download-content">
+                <h2 class="section-title">Ready to Transform Your iPhone?</h2>
+                <p class="download-subtitle">Get started with iDeck and turn your iPhone into a powerful remote control for your computer.</p>
+                <div class="download-buttons">
+                    <a href="https://github.com/nackagymnasium/iDeck" class="download-btn github-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 19C4 20.5 4 16.5 2 16M22 16V19C22 20.1046 21.1046 21 20 21H16C14.8954 21 14 20.1046 14 19V16M22 16L20 14L18 16M22 16H18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div>
+                            <span class="store-text">View on</span>
+                            <span class="store-name">GitHub</span>
+                        </div>
+                    </a>
+                    <a href="#setup" class="download-btn setup-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14.7 6.3A1 1 0 0 0 13 5H5A2 2 0 0 0 3 7V19A2 2 0 0 0 5 21H19A2 2 0 0 0 21 19V12A1 1 0 0 0 19.7 10.3L14.7 6.3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14 2V8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M16 13V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 13V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 13V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <div>
+                            <span class="store-text">Setup</span>
+                            <span class="store-name">Instructions</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Setup Section -->
+    <section id="setup" class="setup">
+        <div class="container">
+            <h2 class="section-title">Quick Setup Guide</h2>
+            <div class="setup-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Prerequisites</h3>
+                        <p>Make sure you have Node.js (v14 or higher) and npm installed on your computer.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Download & Install</h3>
+                        <p>Clone or download the repository from GitHub and run <code>npm install</code> to install dependencies.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Start the Server</h3>
+                        <p>Run <code>npm start</code> to launch the server on port 3000. Note the URL displayed in your terminal.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Connect Your iPhone</h3>
+                        <p>Open Safari on your iPhone and navigate to <code>http://YOUR_COMPUTER_IP:3000</code> on the same network.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Add to Home Screen</h3>
+                        <p>Tap the Share button in Safari, select "Add to Home Screen" for a full-screen app experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>iDeck</h3>
+                    <p>Transform your iPhone into a StreamDeck alternative.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#screenshots">Screenshots</a></li>
+                        <li><a href="https://github.com/nackagymnasium/iDeck">GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/nackagymnasium/iDeck#setup">Setup Guide</a></li>
+                        <li><a href="https://github.com/nackagymnasium/iDeck/issues">Support</a></li>
+                        <li><a href="https://github.com/nackagymnasium/iDeck/blob/main/LICENSE">License</a></li>
+                        <li><a href="https://github.com/nackagymnasium/iDeck">Source Code</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 iDeck. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
